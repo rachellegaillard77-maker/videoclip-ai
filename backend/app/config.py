@@ -1,6 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -12,8 +13,12 @@ class Settings(BaseSettings):
     allowed_origins: str = "http://localhost:3000"
     ffmpeg_bin: str = "ffmpeg"
     ffprobe_bin: str = "ffprobe"
+    whisper_api_url: str | None = None
+    whisper_api_key: SecretStr | None = None
+    whisper_model: str = "Systran/faster-whisper-small"
+    whisper_timeout_seconds: int = 1800
 
-    model_config = SettingsConfigDict(env_file="../.env", extra="ignore")
+    model_config = SettingsConfigDict(env_file="../.env", env_ignore_empty=True, extra="ignore")
 
     @property
     def origins(self) -> list[str]:

@@ -6,6 +6,10 @@ services:
     environment:
       MEDIA_DIR: /app/media
       ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3000}
+      WHISPER_API_URL: ${WHISPER_API_URL:-}
+      WHISPER_API_KEY: ${WHISPER_API_KEY:-}
+      WHISPER_MODEL: ${WHISPER_MODEL:-Systran/faster-whisper-small}
+      WHISPER_TIMEOUT_SECONDS: ${WHISPER_TIMEOUT_SECONDS:-1800}
     volumes:
       - media-data:/app/media
     ports:
@@ -15,6 +19,11 @@ services:
       interval: 20s
       timeout: 5s
       retries: 3
+  speaches:
+    image: ghcr.io/speaches-ai/speaches:latest-cpu
+    profiles: ["ai"]
+    volumes:
+      - whisper-model-cache:/home/ubuntu/.cache/huggingface/hub
   web:
     build:
       context: .
@@ -28,3 +37,4 @@ services:
 
 volumes:
   media-data:
+  whisper-model-cache:

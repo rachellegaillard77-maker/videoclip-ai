@@ -116,3 +116,36 @@ footer .brand{font-size:16px}footer .brand-mark{width:25px;height:25px;font-size
 .info-page .primary-button{margin-top:15px;color:white}
 @media(max-width:760px){.topbar{height:67px;padding:0 20px}.topbar nav{display:none}.nav-cta{padding:9px 10px;font-size:10px}.hero{min-height:auto;padding:61px 23px 42px;grid-template-columns:1fr}.hero h1{font-size:43px;letter-spacing:-2.6px}.hero-text{font-size:13px}.hero-art{height:320px;margin-top:16px;transform:scale(.92)}.platforms{margin-top:30px}.trust-strip{padding:20px 15px}.trust-strip>div{gap:14px;flex-wrap:wrap}.trust-strip span{font-size:9px}.tool-section{padding:64px 16px}.section-heading h2,.steps-section h2{font-size:26px}.maker{padding:15px}.engine-label{font-size:7px}.editor{grid-template-columns:1fr;gap:11px}.preview-wrap video{max-height:340px}.clip-settings{display:grid;grid-template-columns:1fr 1fr}.clip-settings .format-select,.clip-settings .clip-hint,.clip-settings .create-button,.clip-settings .download-button{grid-column:1/-1}.steps-grid{grid-template-columns:1fr;gap:12px}.steps-section{padding:60px 19px}.step{padding:20px}footer{flex-wrap:wrap;gap:12px;padding:22px 20px}footer p{order:3;width:100%}.info-page{padding:28px 22px 70px}.info-page>.brand{margin-bottom:60px}.info-page h1{font-size:35px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.analysis-panel{grid-column:1/-1;margin-top:8px;padding:20px;border:1px solid #e5ebe4;border-radius:10px;background:#fbfcfa}
+.analysis-title{display:flex;align-items:center;gap:12px}
+.analysis-title h3{font:700 14px Manrope,sans-serif;margin:0 0 4px}
+.analysis-title p,.analysis-note{font-size:10px;line-height:1.7;color:#7b8780;margin:0}
+.analysis-actions{display:grid;grid-template-columns:1fr 1.2fr;gap:12px;align-items:end;margin-top:18px}
+.analysis-actions label{font-size:10px;color:#6e7a72;font-weight:600}
+.analysis-actions select{display:block;width:100%;margin-top:6px;border:1px solid #e2e8e1;border-radius:6px;padding:11px;background:#fff;color:#2f3c35;font:12px "DM Sans",sans-serif}
+.analysis-actions .create-button{width:100%;gap:10px}
+.analysis-note{margin-top:13px}
+.analysis-note code{padding:2px 4px;border-radius:3px;background:#edf1e9;color:#435538}
+.analysis-progress{margin-top:16px;font-size:10px;color:#5f6d61}
+.analysis-progress progress{display:block;width:100%;height:7px;margin-top:9px;accent-color:#839b4d}
+.analysis-results{margin-top:18px;border-top:1px solid #e7ece5;padding-top:15px}
+.analysis-summary{font-size:10px;color:#758078;margin-bottom:12px}
+.suggested-clip{padding:15px;margin:10px 0;background:#fff;border:1px solid #e7ece5;border-radius:8px}
+.suggested-heading{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.suggested-heading>div{display:flex;gap:8px;align-items:flex-start}
+.suggested-heading h4{font:700 13px Manrope,sans-serif;margin:0;line-height:1.5}
+.clip-rank,.clip-score{font-size:9px;color:#71843e;font-weight:700;white-space:nowrap}
+.clip-score{padding:5px 7px;border-radius:5px;background:#f0f5e8}
+.suggested-description,.score-reasons{font-size:10px;line-height:1.6;color:#77827b;margin:8px 0}
+.score-reasons{font-size:9px;color:#8a948d}
+.suggested-preview{display:block;width:100%;max-height:310px;background:#17211d;border-radius:6px}
+.suggested-downloads{display:flex;gap:8px;margin-top:9px}
+.suggested-downloads .download-button{width:auto;flex:1;font-size:10px}
+.subtitle-editor{margin-top:15px;padding-top:12px;border-top:1px solid #eef1ed}
+.subtitle-editor>strong{font-size:10px}
+.subtitle-line{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:start;margin-top:9px}
+.subtitle-line>span{padding-top:9px;font-size:9px;color:#829087}
+.subtitle-line textarea{width:100%;resize:vertical;padding:8px;border:1px solid #e2e8e1;border-radius:6px;font:11px/1.5 "DM Sans",sans-serif;color:#344039}
+.save-subtitles{margin-top:9px;font-size:10px}
+.save-subtitles:disabled{opacity:.5}
+@media(max-width:760px){.analysis-panel{padding:14px}.analysis-actions{grid-template-columns:1fr}.suggested-clip{padding:12px}.suggested-heading{flex-direction:column}.suggested-downloads{flex-direction:column}.suggested-downloads .download-button{width:100%}.subtitle-line{grid-template-columns:72px 1fr}}
