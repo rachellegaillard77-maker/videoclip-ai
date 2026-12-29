@@ -1,0 +1,5 @@
+import Link from "next/link";
+
+export default function AboutPage() {
+  return <main className="info-page"><Link className="brand" href="/"><span className="brand-mark">C</span> clipstudio<span className="brand-ai">AI</span></Link><div className="eyebrow">À PROPOS</div><h1>Une création vidéo plus simple.</h1><p>ClipStudio est un projet open source en construction. Cette première version permet d’importer une vidéo, de sélectionner manuellement un passage et de générer un MP4 recadré avec FFmpeg.</p><h2>Ce qui fonctionne aujourd’hui</h2><ul><li>Import vidéo depuis ordinateur et mobile</li><li>Export réel avec FFmpeg en 9:16, 1:1 et 16:9</li><li>Suppression automatique des fichiers temporaires après 24 heures</li></ul><h2>Ce qui n’est pas encore activé</h2><p>La détection de passages par IA, la transcription Whisper, le suivi de visages, les sous-titres, les comptes et les publications vers les réseaux sociaux ne sont pas disponibles dans cette version.</p><Link className="primary-button" href="/#outil">Créer un clip <span aria-hidden="true">→</span></Link></main>;
+}
